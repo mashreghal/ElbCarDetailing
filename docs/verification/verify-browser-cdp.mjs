@@ -747,7 +747,7 @@ try {
 
   for (const htmlFile of ['index.html', 'impressum.html', 'datenschutz.html', '404.html']) {
     const htmlContent = fs.readFileSync(path.join(ROOT, htmlFile), 'utf8');
-    const localRefs = [...htmlContent.matchAll(/\b(?:href|src)="([^"#?]+)"/g)]
+    const localRefs = [...htmlContent.matchAll(/\b(?:href|src)="([^"#?]+)(?:\?[^"#]*)?"/g)]
       .map(m => m[1])
       .filter(u => !/^(?:https?:|mailto:|tel:|javascript:|\/$)/.test(u));
     const missingAssets = localRefs.filter(u => {

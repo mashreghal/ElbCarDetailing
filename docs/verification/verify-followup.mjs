@@ -183,7 +183,7 @@ for (const [name, html] of pages) {
   assert(emptyImgs.length === 0, `Static (${name}): Zero empty <img> elements`);
 
   // Check local asset references
-  for (const m of html.matchAll(/\b(?:href|src)="([^"#?]+)"/g)) {
+  for (const m of html.matchAll(/\b(?:href|src)="([^"#?]+)(?:\?[^"#]*)?"/g)) {
     const ref = m[1];
     if (/^(?:https?:|mailto:|tel:|javascript:|\/$)/.test(ref)) continue;
     totalLocalRefs++;
