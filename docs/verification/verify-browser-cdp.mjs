@@ -97,7 +97,7 @@ try {
     };
   })()`);
 
-  assert(audit.keyCounts.de === 272 && audit.keyCounts.en === 272 && audit.keyCounts.tr === 272,
+  assert(audit.keyCounts.de === 278 && audit.keyCounts.en === 278 && audit.keyCounts.tr === 278,
     `Translation dictionaries have identical key counts: DE=${audit.keyCounts.de}, EN=${audit.keyCounts.en}, TR=${audit.keyCounts.tr}`);
   assert(audit.badSync.length === 0, `Static German HTML matches translations.de (0 mismatches)`);
   assert(audit.dupIds.length === 0, `Zero duplicate IDs in index.html`);

@@ -300,6 +300,13 @@ const translations = {
     footer_impressum: "Impressum",
     footer_datenschutz: "Datenschutz",
     footer_rights: "Alle Rechte vorbehalten.",
+    // Seasonal: Christmas & Holidays
+    xmas_badge: "Frohe Weihnachten & Festtage",
+    xmas_aria: "Weihnachtsgrüße",
+    xmas_eyebrow: "Weihnachtsgrüße aus Finkenwerder",
+    xmas_title: "Frohe Weihnachten & erholsame Feiertage",
+    xmas_text: "Wir danken Ihnen herzlich für Ihr Vertrauen in diesem Jahr und wünschen Ihnen und Ihrer Familie eine besinnliche Weihnachtszeit, schöne Festtage und allzeit gute Fahrt.",
+    xmas_footer: "Frohe Festtage und einen glänzenden Start ins neue Jahr.",
   },
 
   en: {
@@ -587,6 +594,13 @@ const translations = {
     footer_impressum: "Legal Notice",
     footer_datenschutz: "Privacy Policy",
     footer_rights: "All rights reserved.",
+    // Seasonal: Christmas & Holidays
+    xmas_badge: "Merry Christmas & Happy Holidays",
+    xmas_aria: "Holiday greetings",
+    xmas_eyebrow: "Season’s Greetings from Finkenwerder",
+    xmas_title: "Merry Christmas & Peaceful Holidays",
+    xmas_text: "Thank you sincerely for your trust this year. We wish you and your family a wonderful Christmas season, joyful holidays, and safe travels always.",
+    xmas_footer: "Happy Holidays and a brilliant start to the New Year.",
   },
 
   tr: {
@@ -874,6 +888,13 @@ const translations = {
     footer_impressum: "Künye",
     footer_datenschutz: "Gizlilik Politikası",
     footer_rights: "Tüm hakları saklıdır.",
+    // Seasonal: Christmas & Holidays
+    xmas_badge: "Mutlu Noeller & İyi Tatiller",
+    xmas_aria: "Yeni yıl ve tatil dilekleri",
+    xmas_eyebrow: "Finkenwerder’den Yeni Yıl Dilekleri",
+    xmas_title: "Mutlu Noeller & Huzurlu Tatiller",
+    xmas_text: "Bu yıl bize duyduğunuz güven için içtenlikle teşekkür eder; size ve ailenize keyifli bir Noel dönemi, huzurlu tatiller ve her zaman güvenli sürüşler dileriz.",
+    xmas_footer: "Mutlu tatiller ve yeni yılda ışıltılı bir başlangıç dileriz.",
   }
 };
 
