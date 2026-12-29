@@ -300,6 +300,12 @@ const translations = {
     footer_impressum: "Impressum",
     footer_datenschutz: "Datenschutz",
     footer_rights: "Alle Rechte vorbehalten.",
+
+    // Seasonal: New Year greeting
+    ny_aria: "Neujahrsgruß",
+    ny_eyebrow: "Danke für 2026",
+    ny_title: "Ein frohes neues Jahr",
+    ny_text: "Wir danken Ihnen herzlich für Ihr Vertrauen im Jahr 2026. Wir wünschen Ihnen und Ihrer Familie ein glückliches neues Jahr und freuen uns darauf, Sie im neuen Jahr wiederzusehen.",
   },
 
   en: {
@@ -587,6 +593,12 @@ const translations = {
     footer_impressum: "Legal Notice",
     footer_datenschutz: "Privacy Policy",
     footer_rights: "All rights reserved.",
+
+    // Seasonal: New Year greeting
+    ny_aria: "New Year greeting",
+    ny_eyebrow: "Thank you for 2026",
+    ny_title: "A happy new year",
+    ny_text: "Thank you sincerely for your trust in 2026. We wish you and your family a happy new year and look forward to seeing you again in the new year.",
   },
 
   tr: {
@@ -874,6 +886,12 @@ const translations = {
     footer_impressum: "Künye",
     footer_datenschutz: "Gizlilik Politikası",
     footer_rights: "Tüm hakları saklıdır.",
+
+    // Seasonal: New Year greeting
+    ny_aria: "Yeni yıl dileği",
+    ny_eyebrow: "2026 için teşekkürler",
+    ny_title: "Mutlu yıllar",
+    ny_text: "2026 yılında bize duyduğunuz güven için içtenlikle teşekkür ederiz. Size ve ailenize mutlu bir yeni yıl diler, yeni yılda sizi yeniden görmeyi umuyoruz.",
   }
 };
 
