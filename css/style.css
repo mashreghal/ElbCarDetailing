@@ -325,6 +325,8 @@ h2>.eyebrow{margin-bottom:16px}
   .hero h1{font-size:clamp(2rem,.6rem + 3vw,3rem)}
   .hero-lead{margin-top:12px}
   .hero-cta{margin-top:22px}
+  .ny-band{margin-bottom:14px;padding:10px 0 12px}
+  .ny-band-text{font-size:.86rem;line-height:1.45}
 }
 
 /* ---------- Trust strip ---------- */
@@ -343,11 +345,10 @@ a.trust-item:hover .trust-big{color:var(--gold-light)}
 .trust-appt .trust-big{color:var(--gold-light)}
 
 /* ---------- New Year greeting ---------- */
-.ny-band{background:var(--stone);color:var(--ink);border-bottom:1px solid rgba(6,18,31,.08);text-align:center}
-.ny-band-inner{display:flex;flex-direction:column;align-items:center;max-width:760px;padding:clamp(36px,5vw,60px) 20px}
-.ny-band-eyebrow{font-family:var(--font-body);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;line-height:1.5;color:var(--gold-ink)}
-.ny-band-title{margin-top:10px;font-size:clamp(1.7rem,1.2rem + 1.5vw,2.35rem);line-height:1.16;color:var(--ink);text-wrap:balance}
-.ny-band-text{margin-top:12px;max-width:46em;font-size:.98rem;line-height:1.65;color:rgba(6,18,31,.78);text-wrap:pretty}
+.ny-band{margin:0 0 22px;padding:14px 0 16px;border-top:1px solid rgba(201,168,76,.35);border-bottom:1px solid rgba(255,255,255,.12)}
+.ny-band-eyebrow{font-family:var(--font-body);font-size:.72rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;line-height:1.5;color:var(--gold-light)}
+.ny-band-title{margin-top:6px;font-family:var(--font-heading);font-size:clamp(1.35rem,1.1rem + .8vw,1.7rem);line-height:1.16;color:#fff;text-wrap:balance}
+.ny-band-text{margin-top:8px;max-width:36em;font-size:.92rem;line-height:1.55;color:rgba(255,255,255,.78);text-wrap:pretty}
 @media (min-width:900px){
   .trust-grid{grid-template-columns:repeat(4,1fr)}
   .trust-item,.trust-item:nth-child(odd){min-height:var(--trust-h);justify-content:center;padding:18px 24px;border-bottom:0;border-right:0}
@@ -780,6 +781,6 @@ body:has(.legal-page){background:var(--ink)}
   .ba-label{background:#fff!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .package-card,.review-card,.contact-info,.faq-item{border:1px solid #999!important}
   .svc,.package-card,.review-card,.ba-slider,.trust-item,.faq-item,.steps li,.ny-band{break-inside:avoid}
-  .ny-band-inner{padding:16px 0!important}
+  .ny-band{margin:0 0 12px;padding:8px 0}
   .footer{padding:16px 0!important;border:0}
 }
